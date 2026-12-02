@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- TIÊU ĐỀ -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ĐẬP CHUỘT"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- BẢNG 3x3 -->
+    <GridLayout
+        android:id="@+id/gridBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:rowCount="3"
+        android:columnCount="3"
+        android:useDefaultMargins="false">
+
+        <Button android:id="@+id/btn0" style="@style/MoleCell" />
+        <Button android:id="@+id/btn1" style="@style/MoleCell" />
+        <Button android:id="@+id/btn2" style="@style/MoleCell" />
+        <Button android:id="@+id/btn3" style="@style/MoleCell" />
+        <Button android:id="@+id/btn4" style="@style/MoleCell" />
+        <Button android:id="@+id/btn5" style="@style/MoleCell" />
+        <Button android:id="@+id/btn6" style="@style/MoleCell" />
+        <Button android:id="@+id/btn7" style="@style/MoleCell" />
+        <Button android:id="@+id/btn8" style="@style/MoleCell" />
+
+    </GridLayout>
+
+    <!-- THÔNG TIN: ĐIỂM + THỜI GIAN -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Điểm"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Thời gian"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="0"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="30"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F" />
+    </LinearLayout>
+
+    <!-- NÚT ĐIỀU KHIỂN -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:useDefaultMargins="true">
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:text="▶ Bắt đầu" />
+
+        <Button
+            android:id="@+id/btnPause"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:text="⏸ Tạm dừng" />
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:text="↻ Chơi lại" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1"
+            android:text="✕ Thoát" />
+
+    </GridLayout>
+
+</LinearLayout>
